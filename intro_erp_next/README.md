@@ -1,7 +1,7 @@
 
 ## Procurement Data Model
 
-The procurement flow links purchase orders and purchase receipts through their respective item tables. The `parent` field connects an item to its document, while `purchase_order` connects a receipt item back to the originating order.
+The procurement flow links purchase orders and purchase receipts through their respective item tables. The `parent` field connects an item to its document, while `purchase_order` connects a receipt item back to the originating order. Apart from the displayed primary and foreign keys, the columns shown in the diagram are examples rather than complete table schemas.
 
 ![ERPNext procurement table relationships](procurement_flow_diagram.svg)
 

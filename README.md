@@ -40,6 +40,10 @@
 ### 5. Session
 
 
+## ERP-Next
+[Intro ERP-Next](intro_erp_next/README.md)
+
+
 ## Cases
 
 ### 1. Case Supplier Cybersecurity Incidences
