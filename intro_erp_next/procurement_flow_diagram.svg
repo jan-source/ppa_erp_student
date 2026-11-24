@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="procurement-flow-diagram-title procurement-flow-diagram-desc" id="procurement_flow_diagram-root">
+        <title id="procurement-flow-diagram-title">ERPNext procurement table relationships</title>
+        <desc id="procurement-flow-diagram-desc">Entity-relationship diagram linking purchase orders and receipts to their item tables through the name, parent, and purchase_order fields.</desc>
+        <defs>
+      <style>#procurement_flow_diagram-root { --paper: #ffffff;
+      --paper-2: #f4f6f8;
+      --ink: #172a45;
+      --muted: #52657a;
+      --soft: #68798b;
+      --rule: #d5dce3;
+      --accent: #c9252c;
+      --accent-tint: #fceff0;
+      --sans: Arial, Helvetica, system-ui, sans-serif;
+      --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+      #procurement_flow_diagram-root { color: var(--ink); font-family: var(--sans); }
+      #procurement_flow_diagram-root .diagram-container { overflow-x: auto; width: 100%; }</style>
+          <marker id="procurement_flow_diagram-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#52657a"/>
+          </marker>
+          <marker id="procurement_flow_diagram-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#c9252c"/>
+          </marker>
+          <marker id="procurement_flow_diagram-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#172a45"/>
+          </marker>
+        </defs>
+
+        <rect width="1280" height="720" fill="#ffffff"/>
+
+        <!-- Relationships are drawn before entities. -->
+        <line x1="496" y1="208" x2="784" y2="208" stroke="#c9252c" stroke-width="2" marker-end="url(#procurement_flow_diagram-arrow-accent)"/>
+        <path d="M 320,304 V 408" fill="none" stroke="#52657a" stroke-width="1.5" marker-end="url(#procurement_flow_diagram-arrow)"/>
+        <line x1="784" y1="512" x2="496" y2="512" stroke="#52657a" stroke-width="1.5" marker-end="url(#procurement_flow_diagram-arrow)"/>
+
+        <!-- Cardinalities and relationship labels. -->
+        <rect x="512" y="190" width="20" height="16" rx="2" fill="#ffffff"/>
+        <text x="522" y="202" fill="#c9252c" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle">1</text>
+        <rect x="752" y="190" width="20" height="16" rx="2" fill="#ffffff"/>
+        <text x="762" y="202" fill="#c9252c" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle">N</text>
+        <rect x="602" y="172" width="76" height="16" rx="2" fill="#ffffff"/>
+        <text x="640" y="184" fill="#c9252c" font-size="9" font-family="'SFMono-Regular', Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">CONTAINS</text>
+
+        <rect x="332" y="320" width="20" height="16" rx="2" fill="#ffffff"/>
+        <text x="342" y="332" fill="#52657a" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle">1</text>
+        <rect x="332" y="380" width="20" height="16" rx="2" fill="#ffffff"/>
+        <text x="342" y="392" fill="#52657a" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle">N</text>
+        <rect x="360" y="344" width="72" height="16" rx="2" fill="#ffffff"/>
+        <text x="396" y="356" fill="#68798b" font-size="9" font-family="'SFMono-Regular', Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">REFERENCES</text>
+
+        <rect x="752" y="494" width="20" height="16" rx="2" fill="#ffffff"/>
+        <text x="762" y="506" fill="#52657a" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle">1</text>
+        <rect x="508" y="494" width="20" height="16" rx="2" fill="#ffffff"/>
+        <text x="518" y="506" fill="#52657a" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle">N</text>
+        <rect x="602" y="476" width="76" height="16" rx="2" fill="#ffffff"/>
+        <text x="640" y="488" fill="#68798b" font-size="9" font-family="'SFMono-Regular', Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">CONTAINS</text>
+
+        <!-- Purchase Order: focal aggregate root. -->
+        <rect x="144" y="112" width="352" height="192" rx="6" fill="#ffffff"/>
+        <rect x="144" y="112" width="352" height="192" rx="6" fill="#fceff0" stroke="#c9252c" stroke-width="2"/>
+        <rect x="144" y="112" width="352" height="64" rx="6" fill="#f8dfe1"/>
+        <rect x="144" y="168" width="352" height="8" fill="#f8dfe1"/>
+        <line x1="144" y1="176" x2="496" y2="176" stroke="#e6a7ab" stroke-width="1"/>
+        <text x="168" y="136" fill="#c9252c" font-size="9" font-family="'SFMono-Regular', Consolas, monospace" font-weight="600" letter-spacing="0.14em">ENTITY · AGGREGATE ROOT</text>
+        <text x="168" y="160" fill="#172a45" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="600">Tab Purchase Order</text>
+        <text x="168" y="208" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace"># name</text>
+        <text x="472" y="208" fill="#52657a" font-size="12" font-family="'SFMono-Regular', Consolas, monospace" text-anchor="end">primary key</text>
+        <text x="168" y="236" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace">supplier</text>
+        <text x="168" y="264" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace">transaction_date · set_warehouse</text>
+
+        <!-- Purchase Order Item. -->
+        <rect x="784" y="112" width="352" height="192" rx="6" fill="#ffffff"/>
+        <rect x="784" y="112" width="352" height="192" rx="6" fill="#ffffff" stroke="#172a45" stroke-width="1.5"/>
+        <rect x="784" y="112" width="352" height="64" rx="6" fill="#f4f6f8"/>
+        <rect x="784" y="168" width="352" height="8" fill="#f4f6f8"/>
+        <line x1="784" y1="176" x2="1136" y2="176" stroke="#d5dce3" stroke-width="1"/>
+        <text x="808" y="136" fill="#52657a" font-size="9" font-family="'SFMono-Regular', Consolas, monospace" font-weight="600" letter-spacing="0.14em">CHILD ENTITY</text>
+        <text x="808" y="160" fill="#172a45" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="600">Tab Purchase Order Item</text>
+        <text x="808" y="208" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace"># name</text>
+        <text x="1112" y="208" fill="#52657a" font-size="12" font-family="'SFMono-Regular', Consolas, monospace" text-anchor="end">primary key</text>
+        <text x="808" y="236" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace">→ parent</text>
+        <text x="1112" y="236" fill="#52657a" font-size="12" font-family="'SFMono-Regular', Consolas, monospace" text-anchor="end">foreign key</text>
+        <text x="808" y="264" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace">item_name · qty · rate · warehouse</text>
+
+        <!-- Purchase Receipt Item: bridge between order and receipt. -->
+        <rect x="144" y="408" width="352" height="208" rx="6" fill="#ffffff"/>
+        <rect x="144" y="408" width="352" height="208" rx="6" fill="#f4f6f8" stroke="#52657a" stroke-width="1.5"/>
+        <rect x="144" y="408" width="352" height="64" rx="6" fill="#e9edf1"/>
+        <rect x="144" y="464" width="352" height="8" fill="#e9edf1"/>
+        <line x1="144" y1="472" x2="496" y2="472" stroke="#c3ccd5" stroke-width="1"/>
+        <text x="168" y="432" fill="#52657a" font-size="9" font-family="'SFMono-Regular', Consolas, monospace" font-weight="600" letter-spacing="0.14em">LINK ENTITY</text>
+        <text x="168" y="456" fill="#172a45" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="600">Tab Purchase Receipt Item</text>
+        <text x="168" y="504" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace"># name</text>
+        <text x="472" y="504" fill="#52657a" font-size="12" font-family="'SFMono-Regular', Consolas, monospace" text-anchor="end">primary key</text>
+        <text x="168" y="532" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace">→ purchase_order</text>
+        <text x="472" y="532" fill="#52657a" font-size="12" font-family="'SFMono-Regular', Consolas, monospace" text-anchor="end">foreign key</text>
+        <text x="168" y="560" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace">→ parent</text>
+        <text x="472" y="560" fill="#52657a" font-size="12" font-family="'SFMono-Regular', Consolas, monospace" text-anchor="end">foreign key</text>
+        <text x="168" y="588" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace">item_code · qty · warehouse</text>
+
+        <!-- Purchase Receipt. -->
+        <rect x="784" y="408" width="352" height="208" rx="6" fill="#ffffff"/>
+        <rect x="784" y="408" width="352" height="208" rx="6" fill="#ffffff" stroke="#172a45" stroke-width="1.5"/>
+        <rect x="784" y="408" width="352" height="64" rx="6" fill="#f4f6f8"/>
+        <rect x="784" y="464" width="352" height="8" fill="#f4f6f8"/>
+        <line x1="784" y1="472" x2="1136" y2="472" stroke="#d5dce3" stroke-width="1"/>
+        <text x="808" y="432" fill="#52657a" font-size="9" font-family="'SFMono-Regular', Consolas, monospace" font-weight="600" letter-spacing="0.14em">ENTITY</text>
+        <text x="808" y="456" fill="#172a45" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="600">Tab Purchase Receipt</text>
+        <text x="808" y="504" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace"># name</text>
+        <text x="1112" y="504" fill="#52657a" font-size="12" font-family="'SFMono-Regular', Consolas, monospace" text-anchor="end">primary key</text>
+        <text x="808" y="532" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace">supplier</text>
+        <text x="808" y="560" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace">posting_date</text>
+        <text x="808" y="588" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace">total_qty</text>
+
+        <!-- Legend. -->
+        <line x1="144" y1="660" x2="1136" y2="660" stroke="#d5dce3" stroke-width="1"/>
+        <text x="144" y="684" fill="#52657a" font-size="9" font-family="'SFMono-Regular', Consolas, monospace" font-weight="600" letter-spacing="0.14em">LEGEND</text>
+        <text x="248" y="684" fill="#c9252c" font-size="13" font-family="'SFMono-Regular', Consolas, monospace" font-weight="600">#</text>
+        <text x="268" y="684" fill="#52657a" font-size="12" font-family="Arial, Helvetica, sans-serif">Primary key</text>
+        <text x="392" y="684" fill="#172a45" font-size="13" font-family="'SFMono-Regular', Consolas, monospace" font-weight="600">→</text>
+        <text x="416" y="684" fill="#52657a" font-size="12" font-family="Arial, Helvetica, sans-serif">Foreign key</text>
+        <text x="552" y="684" fill="#52657a" font-size="12" font-family="'SFMono-Regular', Consolas, monospace" font-weight="600">1 / N</text>
+        <text x="604" y="684" fill="#52657a" font-size="12" font-family="Arial, Helvetica, sans-serif">Cardinality</text>
+        <rect x="744" y="674" width="18" height="12" rx="2" fill="#fceff0" stroke="#c9252c" stroke-width="1"/>
+        <text x="776" y="684" fill="#52657a" font-size="12" font-family="Arial, Helvetica, sans-serif">Purchase Order root</text>
+      </svg>
