@@ -34,6 +34,9 @@
 - [Predicting late Purchase Order Starting Point](sessions/4_session/purchase_data_erp_next_starting_point.ipynb)
 ([Open in Colab](https://colab.research.google.com/github/jan-source/ppa_erp_student/blob/main/sessions/4_session/purchase_data_erp_next_starting_point.ipynb))
 
+- [Predicting late Purchase Order WIP](sessions/4_session/purchase_data_erp_next_wip.ipynb)
+([Open in Colab](https://colab.research.google.com/github/jan-source/ppa_erp_student/blob/main/sessions/4_session/purchase_data_erp_next_wip.ipynb))
+
 - [Predicting late Purchase Order Solution](sessions/4_session/purchase_data_erp_next_starting_point.ipynb)
 ([Open in Colab](https://colab.research.google.com/github/jan-source/ppa_erp_student/blob/main/sessions/4_session/purchase_data_erp_next.ipynb))
 
