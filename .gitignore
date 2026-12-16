@@ -5,3 +5,4 @@ output/*
 managingGit.md
 *.pkl
 .venv/
+sessions/**/*.png
